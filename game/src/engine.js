@@ -156,6 +156,9 @@ export function checkWinner(state) {
   if (!p) state.winner = "enemy";
   return state.winner;
 }
+export function graveCount(state) {
+  return state.grid.flat().filter(t => t.grave).length;
+}
 export function battleSummary(state) {
   return { turn: state.turn, graves: state.grid.flat().filter(t => t.grave).length,
     raised: state.gravesRaised, alive: state.units.filter(u => u.hp > 0).length, winner: state.winner };
