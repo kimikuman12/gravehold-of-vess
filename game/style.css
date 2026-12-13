@@ -1,0 +1,5 @@
+body { margin: 0; background: #0b0e1e; color: #f2e6c9; font-family: Georgia, serif; }
+#wrap { max-width: 1280px; margin: 0 auto; padding: 12px; }
+h1 { text-align: center; letter-spacing: 4px; margin: 8px 0 2px; }
+#tag, #help { text-align: center; color: #cfe8ff; }
+#game { width: 100%; height: auto; display: block; border: 2px solid #7fd4ff; border-radius: 12px; }
